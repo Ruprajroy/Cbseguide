@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #007bff; color: white; padding: 20px; text-align: center; }
+        .dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px; }
+        .card { background: white; border-radius: 8px; padding: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card h3 { margin-top: 0; }
+        button { background-color: #28a745; color: white; border: none; padding: 10px; cursor: pointer; border-radius: 4px; }
+        button:hover { background-color: #218838; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Your Educational Dashboard</h1>
+        <p>Access study materials, quizzes, and more!</p>
+    </header>
+    <div class="dashboard">
+        <div class="card">
+            <h3>Mathematics</h3>
+            <p>Explore algebra, geometry, and calculus resources.</p>
+            <button onclick="alert('Redirecting to Math section!')">View Materials</button>
+        </div>
+        <div class="card">
+            <h3>Science</h3>
+            <p>Physics, Chemistry, and Biology notes.</p>
+            <button onclick="alert('Redirecting to Science section!')">View Materials</button>
+        </div>
+        <div class="card">
+            <h3>Quizzes</h3>
+            <p>Test your knowledge with interactive quizzes.</p>
+            <button onclick="alert('Starting Quiz!')">Take Quiz</button>
+        </div>
+        <div class="card">
+            <h3>Assignments</h3>
+            <p>Download and submit assignments.</p>
+            <button onclick="alert('Opening Assignments!')">View Assignments</button>
+        </div>
+    </div>
+    <script>
+        // Basic JS for interactivity (e.g., load data dynamically)
+        console.log("Dashboard loaded!");
+        // You can add AJAX to fetch real data from an API here
+    </script>
+</body>
+</html>
